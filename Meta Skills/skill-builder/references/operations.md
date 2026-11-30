@@ -12,6 +12,25 @@ Separate the successful decision from incidental details such as filenames, tool
 
 Example: Notes say to record a test line and check playback. Keep the observable rule: play back one test line and fix unclear speech or unreadable proof before filming the rest. Do not require a specific microphone or camera unless the deliverable depends on it.
 
+## Package usable source materials
+
+Before drafting, inventory each reusable template, prompt, worksheet, checklist, and worked example in the supplied material. Record the source, package path or section, selection condition, and the output or decision it supports. Give each item a disposition such as included, adapted, missing from the supplied material, or out of scope with a reason. List individual items even when they share one file.
+
+| Resource | What the agent needs in the package |
+|---|---|
+| Template | Fillable text, placeholder meanings, required order, and constraints. A description can help the agent select the template. |
+| Prompt or worksheet | The required inputs, runnable prompt or questions, decision-relevant order, and expected response. |
+| Checklist | Observable checks and what to do when a check fails. |
+| Worked example | Enough of the supplied input, decision, and result to show why the choice works or fails. Identify reported results and distinguish real source cases from synthetic test fixtures. |
+
+Place supporting materials in linked references or examples as appropriate. In SKILL.md, name when to choose the resource, where to open it, and how to apply it. Record missing assets without inventing source material. Label project adaptations and honor naming and lesson-label preferences in working guidance.
+
+## Verify resource use
+
+Run fresh, isolated cases with the packaged skill and realistic briefs. Keep the expected resource and its distinctive requirements with the evaluator. Check which resource and section the agent used and whether those requirements appear in the deliverable. Include a case where another resource should win, where alternatives exist, and a case with a missing required input or asset. Check that the affected result stays provisional when the missing material is consequential.
+
+For chained skills, give the downstream skill the actual output and confirm it can continue using the inherited decision and evidence. Report resource coverage, output quality, and packet or handoff validation separately. Mark fresh behavior unverified when the runtime cannot exercise it.
+
 ## Clarification at any stage
 
 Put this rule in the generated SKILL.md and adapt its examples to the task.

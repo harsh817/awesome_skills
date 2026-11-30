@@ -21,6 +21,16 @@ Progressive disclosure:
 - Record the exit code and diagnostic for each trusted verifier run. A nonzero exit counts only when the verifier rejects the intended rule. Missing arguments, missing files, and interpreter errors leave that check unverified. Flag missing fixtures even if an auditor-created case reproduces the failure.
 - For a managed package, check manifest paths and recorded hashes against the installed or staged package according to its installer. Check that references, fixture paths, and documented verifier paths resolve. Treat a missing manifest as a finding when managed installation requires one.
 
+## Source material coverage
+
+Compare the source inventory with the package. Check each item's source, package path or section, selection condition, and deliverable or decision. Open the package content and confirm a template is fillable, a prompt or worksheet is runnable, a checklist is actionable, or a worked example shows the decision and result. Titles, summaries, and links alone leave coverage incomplete. Check that SKILL.md tells the agent when to choose the resource, where to open it, and how to apply it. Record missing assets and distinguish real examples, project adaptations, and synthetic fixtures. If the sources are unavailable, mark fidelity and completeness unverified.
+
+## Test resource use
+
+Use the packaged skill in a fresh, isolated run with a realistic brief. Withhold the expected resource and distinctive output requirements from the agent. Check the chosen file or section and inspect the deliverable for its distinctive structure or decision. Include a brief that should favor a different resource, where alternatives exist, and a case with a missing required asset or input. Confirm the agent handles the gap without fabricating material or marking the affected result ready.
+
+When a downstream skill exists, pass it the actual deliverable and check that it uses the inherited context without asking the user to repeat it. Record resource coverage, output quality, and handoff or packet validation independently. A clean packet validates the interface. Use the deliverable to judge whether the method was applied. If fresh execution is unavailable, report the remaining behavioral checks as unverified.
+
 ## Clarification at any stage
 
 Check the main SKILL.md for an explicit instruction to ask a focused question whenever a missing, ambiguous, or conflicting fact could materially degrade the output, including during drafting, verification, and handoff. An instruction limited to intake or a generic instruction to make assumptions leaves this check open. Score the gap under Policy and under Termination if it could lead to returning an affected result as final.
