@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course Skill Analyzer"
+  short_description: "Turn a course into a minimal skill pipeline"
+  default_prompt: "Use $course-skill-analyzer to map these course materials into the smallest useful skill pipeline."

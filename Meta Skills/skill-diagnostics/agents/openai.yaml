@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Diagnostics"
+  short_description: "Audit a skill and verify its handoffs"
+  default_prompt: "Use $skill-diagnostics to audit this skill and propose targeted fixes."

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "skill_count": 2,
+  "skills": [
+    {
+      "name": "write-script",
+      "trigger": "A creator has a viewer, premise, and supportable payoff.",
+      "deliverable": "Script package",
+      "verification": "Check for narration, ordered beats, and a payoff field.",
+      "procedure": [
+        "Select the decisive evidence.",
+        "Draft spoken narration.",
+        "Check that the ending answers the opening."
+      ]
+    },
+    {
+      "name": "review-cut",
+      "trigger": "A creator has a playable version and an approved script.",
+      "deliverable": "Cut review",
+      "verification": "Check timestamp ranges against media duration and require an acceptance check per note.",
+      "procedure": [
+        "Watch and listen to the intended cut.",
+        "Compare observed beats with the script.",
+        "Write timestamped fixes with acceptance checks."
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "name": "development",
+      "skills": [
+        "write-script"
+      ]
+    },
+    {
+      "name": "review",
+      "skills": [
+        "review-cut"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "S01",
+      "skill": "write-script",
+      "path": "references/outline.md"
+    },
+    {
+      "id": "S01a",
+      "skill": "write-script",
+      "path": "examples/narration-walkthrough.md"
+    },
+    {
+      "id": "S02",
+      "skill": "review-cut",
+      "path": "references/review-method.md"
+    }
+  ],
+  "handoffs": [
+    {
+      "from": "write-script",
+      "to": "review-cut",
+      "transfer": "Pass the ready script path, approved opening, beats, and payoff into cut review once the intended media is playable."
+    }
+  ]
+}

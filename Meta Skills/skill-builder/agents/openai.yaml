@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Builder"
+  short_description: "Create, merge, or improve agent skills"
+  default_prompt: "Use $skill-builder to turn these notes into a compact, testable skill."

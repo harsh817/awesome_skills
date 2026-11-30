@@ -6,7 +6,13 @@ This repository contains a coordinated set of skills based on the design princip
 
 ## Software Engineering
 
-All skills live under `Software Engineering/`.
+Software engineering skills live under `Software Engineering/`.
+
+## Meta Skills
+
+- [Course Skill Analyzer](Meta%20Skills/course-skill-analyzer/SKILL.md) decomposes course material into a skill pipeline with verifiable handoffs.
+- [Skill Builder](Meta%20Skills/skill-builder/SKILL.md) creates or improves skill packages.
+- [Skill Diagnostics](Meta%20Skills/skill-diagnostics/SKILL.md) audits skill routing, instructions, and output checks.
 
 ## Video Video Editing
 
