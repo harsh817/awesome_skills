@@ -8,6 +8,8 @@ This repository contains a coordinated set of skills based on the design princip
 
 Software engineering skills live under `Software Engineering/`.
 
+- [Build and Review a Landing Page](Software%20Engineering/build-review-landing-page/SKILL.md) takes a landing page from copy and references through previews, implementation, device checks, and an authorized review link.
+
 ## Meta Skills
 
 - [Course Skill Analyzer](Meta%20Skills/course-skill-analyzer/SKILL.md) decomposes course material into a skill pipeline with verifiable handoffs.
