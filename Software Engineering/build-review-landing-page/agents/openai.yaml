@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build and Review a Landing Page"
+  short_description: "Design, preview, and verify landing pages"
+  default_prompt: "Use $build-review-landing-page to turn my copy and visual references into a responsive landing page with reviewable previews."
